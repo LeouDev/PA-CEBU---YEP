@@ -16,7 +16,7 @@ export default function Carousel() {
   const per = Math.ceil(PHOTOS.length / TIERS)
   const tiers = useMemo(() => Array.from({ length: TIERS }, (_, t) => maps.slice(t * per, t * per + per)), [maps, per])
   // alternate directions so the rings counter-rotate
-  useFrame((_, dt) => rings.current.forEach((g, t) => g && (g.rotation.y += dt * (t % 2 ? -0.18 : 0.22))))
+  useFrame((_, dt) => rings.current.forEach((g, t) => g && (g.rotation.y += dt * (t % 2 ? -0.07 : 0.09))))
   const [x, z] = CAROUSEL
   return (
     <group position={[x, 0, z]}>
