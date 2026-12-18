@@ -4,6 +4,7 @@ import { RigidBody, CuboidCollider } from '@react-three/rapier'
 import { Instances, Instance, RoundedBox, useTexture } from '@react-three/drei'
 import { RoundedBoxGeometry } from 'three/examples/jsm/geometries/RoundedBoxGeometry.js'
 import { tex } from './textures.js'
+import Carousel from './Carousel.jsx'
 
 // Room in metres: x -2.2 (wood wall) .. 2.2 (plaster wall), z 1.2 (door) .. -12.6 (back); z -4.4..-8.4 is the added pool zone, height 2.65.
 export const W = 4.4, H = 2.65, Z0 = 1.2, Z1 = -12.6
@@ -425,6 +426,7 @@ export default function Room() {
       <AcousticPanels M={M} />
       <Sofa M={M} />
       <CoffeeArea M={M} />
+      <Carousel />
       <PoolArea M={M} />
       <ProjectorScreen M={M} />
       <MeetingArea M={M} />

@@ -78,7 +78,7 @@ export default function Player({ cinematic, resetKey }) {
 // Slow dolly loop through the room for cinematic mode.
 const path = new THREE.CatmullRomCurve3([
   [0.2, 1.55, 0.85], [-1.0, 1.35, -0.6], [-1.3, 1.6, -3.4], [-1.4, 1.5, -6.4], [-0.2, 1.9, -9.0],
-  [1.2, 1.4, -10.0], [-0.9, 1.7, -12.0], [-1.5, 1.2, -9.6], [1.5, 1.4, -7.6], [1.4, 1.2, -4.8], [0.0, 1.0, -3.4], [1.2, 1.3, -0.4],
+  [1.2, 1.4, -10.0], [-0.9, 1.7, -12.0], [-1.5, 1.2, -9.6], [1.5, 1.4, -7.6], [1.4, 1.2, -4.8], [0.3, 1.0, -2.95], [1.2, 1.3, -0.4],
 ].map((p) => new THREE.Vector3(...p)), true, 'centripetal')
 const look = new THREE.Vector3()
 
